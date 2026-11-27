@@ -1,0 +1,11 @@
+{
+  "name": "Trees Hate You",
+  "short_name": "Trees Hate You",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#080808",
+  "theme_color": "#101010",
+  "description": "Trees Hate You - game Unity WebGL yang dapat dimainkan offline setelah pemuatan awal."
+}
